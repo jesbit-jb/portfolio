@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jéssica Bitencourt — Links</title>
+<meta name="claude:search" content="Página de links pessoais no formato de uma etiqueta de roupa: retrato, nome, área de atuação e botões para WhatsApp, portfólio, LinkedIn, Lattes, Instagram e e-mail. Funciona como um cartão de contato digital, parecido com um link na bio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* VOICE: elegante, direto, de bastidor de desfile
+   IDEA: etiqueta de roupa pendurada (tag com furo e cordão)
+   PICTURE: o retrato dentro da etiqueta, em P&B, colorindo ao toque
+   COLOUR and TYPE: papel, grafite e vermelho do portfólio; Anton + Instrument Serif + Archivo
+   LAYOUT: uma coluna centrada, a etiqueta é a página inteira */
+:root{color-scheme:light dark;--bg:light-dark(#E7E2DB,#0f0d0d);--tag:light-dark(#F1EEE9,#1d1919);--ink:light-dark(#141111,#F1EEE9);--soft:light-dark(#4B4646,#BAB3AE);--line:light-dark(#D3CCC3,#3A3434);--red:#D2231C}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:16px/1.5 'Archivo',system-ui,sans-serif;overflow-x:clip;display:flex;justify-content:center;padding:0 16px 48px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{width:100%;max-width:420px;display:flex;flex-direction:column;align-items:center}
+.cord{position:relative;z-index:2;width:2px;height:76px;margin-bottom:-20px;background:linear-gradient(var(--soft),var(--red));opacity:.7}
+.tag{position:relative;width:100%;background:var(--tag);border-radius:22px 22px 10px 10px;padding:34px 26px 26px;box-shadow:0 1px 0 var(--line),0 24px 50px -30px rgba(0,0,0,.45);transform-origin:50% 0;animation:sway 1.4s ease-out both}
+@keyframes sway{0%{transform:rotate(-3deg) translateY(-8px);opacity:0}60%{transform:rotate(1.2deg)}100%{transform:none;opacity:1}}
+.hole{position:absolute;top:12px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 2px var(--line)}
+.pic{margin:10px auto 0;width:150px;aspect-ratio:4/5;border-radius:999px 999px 14px 14px;overflow:hidden;background:var(--line)}
+.pic img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;filter:grayscale(1) contrast(1.05);transition:filter .6s}
+.pic:hover img,.pic:active img{filter:none}
+h1{font:400 clamp(40px,12vw,52px)/1 'Anton',Impact,sans-serif;letter-spacing:.01em;text-transform:uppercase;text-align:center;margin:22px 0 6px}
+
+.role span{white-space:nowrap}.role{font:italic 19px/1.3 'Instrument Serif',Georgia,serif;text-align:center;color:var(--soft);margin:0}
+.role b{font-style:normal;color:var(--red);font-weight:400}
+.meta{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin:14px 0 22px;padding-bottom:20px;border-bottom:1px dashed var(--line)}
+.links{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.links a{display:flex;align-items:center;gap:14px;min-height:56px;padding:10px 16px;border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;transition:background .2s,border-color .2s,transform .2s}
+.links a:hover,.links a:focus-visible{border-color:var(--ink);transform:translateY(-1px)}
+.links a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.links a.main{background:var(--ink);color:var(--tag);border-color:var(--ink)}
+.ic{flex:none;width:22px;height:22px}
+.lb{flex:1;display:flex;flex-direction:column;line-height:1.25}
+.lb b{font-weight:600;font-size:16px}
+.lb small{font-size:13px;opacity:.72}
+.ar{flex:none;font-size:18px;opacity:.6}
+.mail{margin:18px 0 0;text-align:center;font-size:14px;color:var(--soft)}
+.mail a{color:var(--ink);font-weight:500;text-decoration:none;border-bottom:1px solid var(--red)}
+.mail button{font:inherit;font-size:13px;margin-left:6px;padding:4px 10px;min-height:32px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--soft);cursor:pointer}
+.foot{margin-top:22px;font:italic 15px 'Instrument Serif',Georgia,serif;color:var(--soft);text-align:center}
+</style>
+<main class="wrap">
+  <div class="cord" aria-hidden="true"></div>
+  <article class="tag">
+    <span class="hole" aria-hidden="true"></span>
+    <div class="pic"><img src="retrato.jpg" alt="Retrato de Jéssica Bitencourt"></div>
+    <h1>Jéssica Bitencourt</h1>
+    <p class="role"><span>Produção de moda <b>|</b> Backstage</span><br><span>Gestão de equipes</span></p>
+    <div class="meta"><span>São Paulo – SP</span></div>
+
+    <ul class="links" id="links"></ul>
+
+    <p class="mail">jbff.work@gmail.com <button type="button" id="cp">Copiar e-mail</button></p>
+  </article>
+  <p class="foot">Obrigada pela visita.</p>
+</main>
+<script>
+{
+const ic={
+ wpp:'<path d="M4 20l1.3-4A8 8 0 1 1 8.3 19z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8.6c.3 2.8 2.6 5.2 5.6 5.8l1-1.3-2-1-.8.8c-1-.4-2-1.4-2.4-2.4l.8-.8-1-2z" fill="currentColor"/>',
+ pf:'<rect x="3.5" y="5" width="17" height="14" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 15l4.5-4 4 3.5 3-2.5 5 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="15.5" cy="9" r="1.5" fill="currentColor"/>',
+ li:'<rect x="3.5" y="3.5" width="17" height="17" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 10.5V16M8 7.8v.1M11.5 16v-5.5M11.5 13c0-1.6 1-2.6 2.3-2.6s2.2.9 2.2 2.6V16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>',
+ lat:'<path d="M3 9l9-4.5L21 9l-9 4.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M7 11v4.5c1.5 1.3 3 2 5 2s3.5-.7 5-2V11M21 9v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>',
+ ig:'<rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="7" r="1.1" fill="currentColor"/>'
+};
+const L=[
+ ['wpp','WhatsApp','Fale comigo direto','https://w.app/jessicabitencourt',1],
+ ['pf','Portfólio','Desfiles, backstage e trajetória','../'],
+ ['li','LinkedIn','Experiência profissional','https://www.linkedin.com/in/j%C3%A9ssica-bitencourt-011380292/'],
+ ['lat','Lattes','Currículo acadêmico (CNPq)','https://busca-cv-lattes.cnpq.br/curriculo/0325376405993862'],
+ ['ig','Instagram','@jbf.f','https://www.instagram.com/jbf.f/']
+];
+document.getElementById('links').innerHTML=L.map(([k,t,s,u,m])=>`<li><a class="${m?'main':''}" href="${u}"${u.startsWith('http')?' target="_blank" rel="noopener"':''}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg><span class="lb"><b>${t}</b><small>${s}</small></span><span class="ar" aria-hidden="true">↗</span></a></li>`).join('');
+const cp=document.getElementById('cp');
+cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('jbff.work@gmail.com');cp.textContent='Copiado'}catch(e){cp.textContent='Selecione e copie'}setTimeout(()=>cp.textContent='Copiar e-mail',2200)});
+}
+</script>
+</body>
+</html>
